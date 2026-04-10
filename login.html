@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Cadastro </title>
+    <link rel="stylesheet" type="text/css" href="./cadastroLogin.css">
+</head>
+<body>
+
+    <div class="container-principal">
+        <div class="container-form">
+            <h3>Login</h3>
+            <form>
+
+                <input type="email" id="email" placeholder="Email:"><br><br>
+
+                <input type="password" id="senha" placeholder="Senha:"><br><br>
+
+                <input type="submit" value="Logar" onclick="Logar()">
+
+            </form>
+        </div>
+    </div>
+
+</body>
+<script>
+    function Logar(){
+        let email = document.getElementById('email').value;
+        let senha = document.getElementById('senha').value;
+
+        if(email == 'admin@gmail.com' && senha == 'admin1'){
+            alert("login Realizado Com Sucesso!!");
+        }
+    }
+
+
+
+</script>
+</html>
